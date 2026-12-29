@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VIRAGE AI｜沒有界線，只有行動</title>
+<meta name="claude:search" content="VIRAGE AI 的繁體中文公司網站。介紹 AI 導入方法、四種實戰專案與四步 MVP 流程，並有可輸入數字的 ROI 試算器。以「沒有界線，只有行動」為主題，深藍與亮黃大色塊。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#061419;--ink:#f4f8f8;--mute:#a9c1c7;--sign:#ffc400;--on:#061419}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);background:var(--bg)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.8 "Noto Sans TC","Microsoft JhengHei",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:10}
+.w{max-width:1120px;margin:auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0);background:rgba(6,20,25,.88);backdrop-filter:blur(10px);z-index:9}
+header .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-block:12px}
+.logo{font-weight:900;font-size:20px;letter-spacing:.08em}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:15px}
+nav a:hover,h3 a:hover{color:var(--sign)}
+a:focus-visible,input:focus-visible{outline:3px solid var(--sign);outline-offset:3px}
+.hero{position:relative;overflow:hidden;min-height:88vh;display:flex;align-items:center}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.95}
+.hero .w{position:relative;width:100%;padding-block:80px;text-shadow:0 2px 18px var(--bg)}
+h1{font-size:clamp(56px,13vw,150px);line-height:1.08;font-weight:900}
+.hero p{max-width:28em;margin:28px 0 36px;font-size:20px}
+.btn{display:inline-block;background:var(--sign);color:var(--on);padding:16px 36px;font-weight:900;font-size:19px;text-decoration:none;border-radius:99px;text-shadow:none;transition:transform .2s}
+.btn:hover{transform:translateX(8px)}
+section{padding:110px 0}
+h2{font-size:clamp(34px,6vw,68px);font-weight:900;line-height:1.25;margin-bottom:48px}
+h3{font-size:clamp(24px,3.5vw,36px);font-weight:900;line-height:1.4}
+h3 a{color:inherit;text-decoration:none;transition:color .2s}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:48px}
+.three h3{color:var(--sign)}
+#projects{background:var(--sign);color:var(--on)}
+#projects h3 a:hover{color:var(--on);text-decoration:underline}
+.row{display:grid;grid-template-columns:1fr 1fr auto;gap:24px;padding:26px 0;align-items:baseline}
+.time{font-weight:900;white-space:nowrap}
+.three p,li p,.out p{color:var(--mute)}
+ol{list-style:none;counter-reset:s}
+li{counter-increment:s;padding:18px 0;display:grid;grid-template-columns:100px 1fr}
+li::before{content:counter(s);font-size:72px;font-weight:900;color:var(--sign);line-height:1;grid-row:span 2}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px}
+label{display:block;margin-bottom:18px}
+input{width:100%;font:900 26px/1.6 inherit;background:#123039;color:var(--ink);border:0;border-radius:12px;padding:8px 16px}
+.big{font-size:clamp(64px,11vw,120px);font-weight:900;color:var(--sign);line-height:1.2;overflow-wrap:anywhere}
+footer{background:var(--sign);color:var(--on);padding:120px 0;text-align:center}
+footer p{margin:0 auto 30px;max-width:30em}
+footer .btn{background:var(--on);color:var(--sign)}
+@media(max-width:640px){.row{grid-template-columns:1fr;gap:4px}nav a{margin:0 14px 0 0}li{grid-template-columns:56px 1fr}li::before{font-size:48px}section{padding:72px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+button.btn{border:0;font-family:inherit;cursor:pointer}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:11;padding:12px 22px;font-size:16px;box-shadow:0 0 0 3px #061419}
+footer{padding-bottom:160px}
+#lang button{font:inherit;font-size:14px;background:none;color:var(--ink);border:0;padding:4px 10px;border-radius:99px;cursor:pointer}
+#lang button[aria-pressed=true]{background:var(--sign);color:var(--on)}
+</style>
+</head>
+<body>
+<header><div class="w">
+<span class="logo">VIRAGE AI</span>
+<div id="lang" role="group" aria-label="Language"><button data-l="0">中文</button><button data-l="1">EN</button><button data-l="2">日本語</button></div><nav><a href="#method">方法</a><a href="#projects">專案</a><a href="#process">流程</a><a href="#roi">ROI 試算</a><a href="#contact">聯絡</a></nav>
+</div></header>
+
+<div class="hero">
+<svg viewBox="0 0 1200 500" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+<path d="M780 540C780 370 1150 390 1130 240S800 150 900-40" fill="none" stroke="#f5b700" stroke-width="70" opacity=".9"/>
+<path d="M780 540C780 370 1150 390 1130 240S800 150 900-40" fill="none" stroke="#061419" stroke-width="5" stroke-dasharray="24 22"/>
+</svg>
+<div class="w">
+<h1>沒有界線<br>只有行動</h1>
+<p>AI 轉型不必等準備好。挑一個最耗時的工作，現在就動手做出第一個可量測的成果。</p>
+<a class="btn" href="#contact">現在就行動</a>
+</div></div>
+
+<main>
+<section id="method"><div class="w">
+<h2>想清楚一件事，然後做</h2>
+<div class="three">
+<div><h3>痛點導向</h3><p>從真實的業務問題出發，拒絕沒有目的的技術實驗。</p></div>
+<div><h3>人效重構</h3><p>節省人工時間、提升單位產能，讓團隊專注在策略與決策。</p></div>
+<div><h3>可擴充</h3><p>驗證有效的做法，能推廣到其他業務線，持續累積回報。</p></div>
+</div></div></section>
+
+<section id="projects"><div class="w">
+<h2>選一個，今天開始</h2>
+<div class="row"><h3><a href="#contact">會議與長文件摘要</a></h3><p>自動整理重點，可匯出 Markdown 或 CSV。</p><span class="time">1–2 天</span></div>
+<div class="row"><h3><a href="#contact">企業知識庫問答</a></h3><p>查詢規章與手冊，回答附上來源與頁碼，降低 AI 幻覺風險。</p><span class="time">約 1 週</span></div>
+<div class="row"><h3><a href="#contact">競品情報追蹤</a></h3><p>AI 代理搜尋市場動態、過濾重複資訊，產出週報。</p><span class="time">1–2 週</span></div>
+<div class="row"><h3><a href="#contact">錄音轉任務看板</a></h3><p>語音轉文字後解析待辦，同步到專案管理工具。</p><span class="time">1–2 週</span></div>
+<p>點專案名稱即可前往熱線。時程為原型開發的預估，實際依資料與系統狀況而定。</p>
+</div></section>
+
+<section id="process"><div class="w">
+<h2>四步向前，不停在簡報</h2>
+<ol>
+<li><h3>場景篩選</h3><p>挑出商業價值高、技術可行、需求明確的場景。</p></li>
+<li><h3>打造 MVP</h3><p>使用現成大語言模型 API，控制成本，快速驗證核心邏輯。</p></li>
+<li><h3>設定 KPI</h3><p>事先約定指標，例如人工處理時間縮短多少。</p></li>
+<li><h3>自動化與規模化</h3><p>把驗證過的原型嵌入日常流程，再推廣到其他部門。</p></li>
+</ol></div></section>
+
+<section id="roi"><div class="w">
+<h2>先算一算，再決定</h2>
+<div class="calc">
+<div>
+<label>每年省下的人力成本（元）<input id="a" type="number" min="0" value="600000"></label>
+<label>每年增加的產值（元）<input id="b" type="number" min="0" value="200000"></label>
+<label>第一年總成本（API、主機、開發、培訓）<input id="c" type="number" min="0" value="400000"></label>
+</div>
+<div class="out" aria-live="polite">
+<p>第一年投資報酬率</p><div class="big" id="r"></div>
+<p>（人力成本節省＋增加產值－總成本）÷ 總成本。預設數字僅為示範，不代表成效保證。</p>
+</div></div></div></section>
+</main>
+
+<footer id="contact"><div class="w">
+<h2>下一步，就是現在</h2>
+<p>告訴我們這件事多久做一次、花多少時間、誰在做。我們一起判斷它適不適合作為第一個 AI 專案。</p>
+<a class="btn" href="tel:0908099449">撥打熱線 0908-099-449</a>
+<p style="margin:36px auto 14px">撥打就是開始。想用 LINE？複製號碼，在 LINE 的「加入好友」用電話號碼搜尋。</p>
+<button class="btn" type="button" id="cp">複製號碼加 LINE</button>
+</div></footer>
+<a class="btn fab" href="tel:0908099449">撥打就是開始</a>
+<script>
+document.getElementById('cp').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('0908099449');b.textContent='已複製 0908099449'}catch(x){b.textContent='請手動輸入 0908099449'}};
+</script>
+
+<script>
+const v=i=>Math.max(0,+document.getElementById(i).value||0);
+function f(){const c=v('c');document.getElementById('r').textContent=c?Math.round((v('a')+v('b')-c)/c*100).toLocaleString()+'%':'請輸入成本'}
+['a','b','c'].forEach(i=>document.getElementById(i).addEventListener('input',f));f();
+</script>
+<script>
+(()=>{const D={"告訴我們這件事多久做一次、花多少時間、誰在做。我們一起判斷它適不適合作為第一個 AI 專案。":["Tell us how often the task happens, how long it takes and who does it. We’ll work out together whether it suits a first AI project.","その業務の頻度、所要時間、担当者を教えてください。最初のAIプロジェクトに適しているか、一緒に判断します。"],"方法": ["Approach", "考え方"], "專案": ["Projects", "プロジェクト"], "流程": ["Process", "進め方"], "ROI 試算": ["ROI calculator", "ROI試算"], "聯絡": ["Contact", "お問い合わせ"], "沒有界線": ["No limits.", "限界はない。"], "只有行動": ["Just action.", "あるのは行動だけ。"], "AI 轉型不必等準備好。挑一個最耗時的工作，現在就動手做出第一個可量測的成果。": ["You don’t need to be ready to start with AI. Pick your most time-consuming task and build a first measurable result now.", "AI導入は、準備が整うのを待つ必要はありません。最も時間のかかる業務を一つ選び、測定できる最初の成果を今すぐ作りましょう。"], "現在就行動": ["Act now", "今すぐ行動"], "想清楚一件事，然後做": ["Get one thing clear, then do it", "一つを見極めて、実行する"], "痛點導向": ["Start from pain points", "課題起点"], "從真實的業務問題出發，拒絕沒有目的的技術實驗。": ["Begin with real business problems, not aimless tech experiments.", "実際の業務課題から出発し、目的のない技術実験はしません。"], "人效重構": ["Rethink productivity", "生産性の再設計"], "節省人工時間、提升單位產能，讓團隊專注在策略與決策。": ["Save manual hours and raise output so your team can focus on strategy and decisions.", "手作業の時間を減らして生産性を高め、チームは戦略と意思決定に集中します。"], "可擴充": ["Scalable", "拡張できる"], "驗證有效的做法，能推廣到其他業務線，持續累積回報。": ["Proven methods can spread to other business lines and keep adding returns.", "効果を確認した手法は他の事業にも展開でき、成果が積み重なります。"], "選一個，今天開始": ["Pick one and start today", "一つ選んで、今日から"], "會議與長文件摘要": ["Meeting and document summaries", "会議・長文の要約"], "自動整理重點，可匯出 Markdown 或 CSV。": ["Key points organized automatically, exportable to Markdown or CSV.", "要点を自動で整理し、MarkdownやCSVで出力できます。"], "1–2 天": ["1–2 days", "1～2日"], "企業知識庫問答": ["Company knowledge Q&A", "社内ナレッジQ&A"], "查詢規章與手冊，回答附上來源與頁碼，降低 AI 幻覺風險。": ["Ask about policies and manuals; answers cite source and page, reducing hallucination risk.", "規程やマニュアルを検索し、出典とページ番号を付けて回答。AIの誤回答リスクを抑えます。"], "約 1 週": ["About 1 week", "約1週間"], "競品情報追蹤": ["Competitor tracking", "競合情報の追跡"], "AI 代理搜尋市場動態、過濾重複資訊，產出週報。": ["An AI agent searches market news, removes duplicates and writes a weekly report.", "AIエージェントが市場動向を検索し、重複を除いて週報を作成します。"], "1–2 週": ["1–2 weeks", "1～2週間"], "錄音轉任務看板": ["Recordings to task boards", "録音からタスクボードへ"], "語音轉文字後解析待辦，同步到專案管理工具。": ["Speech is transcribed, to-dos are extracted and synced to your project tool.", "音声を文字に起こしてタスクを抽出し、管理ツールに同期します。"], "點專案名稱即可前往熱線。時程為原型開發的預估，實際依資料與系統狀況而定。": ["Tap a project name to reach the hotline. Timelines are prototype estimates and depend on your data and systems.", "プロジェクト名をタップするとホットラインに移動します。期間は試作の目安で、データやシステムの状況により変わります。"], "四步向前，不停在簡報": ["Four steps forward, not stuck in slides", "資料で終わらせない4ステップ"], "場景篩選": ["Choose the use case", "活用場面の選定"], "挑出商業價值高、技術可行、需求明確的場景。": ["Select cases with high value, technical feasibility and a clear need.", "事業価値が高く、実現可能でニーズが明確な場面を選びます。"], "打造 MVP": ["Build the MVP", "MVPの構築"], "使用現成大語言模型 API，控制成本，快速驗證核心邏輯。": ["Use existing LLM APIs to control costs and test the core logic quickly.", "既存の大規模言語モデルAPIでコストを抑え、中核の仕組みを素早く検証します。"], "設定 KPI": ["Set KPIs", "KPIの設定"], "事先約定指標，例如人工處理時間縮短多少。": ["Agree on metrics up front, such as how much manual processing time is saved.", "手作業の時間をどれだけ短縮するかなど、指標を事前に決めます。"], "自動化與規模化": ["Automate and scale", "自動化と展開"], "把驗證過的原型嵌入日常流程，再推廣到其他部門。": ["Embed the proven prototype in daily work, then extend it to other teams.", "検証済みの試作を日常業務に組み込み、他部門へ広げます。"], "先算一算，再決定": ["Run the numbers, then decide", "まず計算してから決める"], "每年省下的人力成本（元）": ["Annual labor cost saved (NT$)", "年間の人件費削減額（台湾ドル）"], "每年增加的產值（元）": ["Annual added output (NT$)", "年間の生産増加額（台湾ドル）"], "第一年總成本（API、主機、開發、培訓）": ["First-year total cost (API, hosting, development, training)", "初年度の総費用（API・サーバー・開発・研修）"], "第一年投資報酬率": ["First-year ROI", "初年度の投資利益率"], "（人力成本節省＋增加產值－總成本）÷ 總成本。預設數字僅為示範，不代表成效保證。": ["(Labor saved + added output − total cost) ÷ total cost. Sample figures only, not a guarantee.", "（人件費削減＋生産増加－総費用）÷総費用。初期値は例であり、効果を保証するものではありません。"], "下一步，就是現在": ["The next step is now", "次の一歩は、今"], "撥打熱線 0908-099-449": ["Call 0908-099-449", "0908-099-449に電話"], "撥打就是開始。想用 LINE？複製號碼，在 LINE 的「加入好友」用電話號碼搜尋。": ["One call starts it. Prefer LINE? Copy the number and search by phone number under “Add friends”.", "電話一本がスタートです。LINEをご希望の方は番号をコピーし、「友だち追加」で電話番号検索してください。"], "複製號碼加 LINE": ["Copy number for LINE", "番号をコピーしてLINE追加"], "撥打就是開始": ["Call to start", "電話で始める"], "請輸入成本": ["Enter a cost", "費用を入力"], "已複製 0908099449": ["Copied 0908099449", "コピーしました 0908099449"], "請手動輸入 0908099449": ["Please type 0908099449", "0908099449を手入力してください"]};const w=document.createTreeWalker(document.body,4),N=[];while(w.nextNode()){const n=w.currentNode,k=n.nodeValue.trim();if(D[k])N.push([n,k])}
+let L=0;const tr=k=>L?D[k][L-1]:k;
+const set=l=>{L=l;N.forEach(([n,k])=>n.nodeValue=tr(k));document.documentElement.lang=['zh-Hant','en','ja'][l];document.title='VIRAGE AI｜'+['沒有界線，只有行動','No limits, just action','限界はない、行動あるのみ'][l];
+document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===l));
+const c=document.getElementById('r');if(!(+document.getElementById('c').value>0))c.textContent=tr('請輸入成本');try{localStorage.lang=l}catch(e){}};
+document.querySelectorAll('#lang button').forEach(b=>b.onclick=()=>set(+b.dataset.l));
+document.getElementById('c').addEventListener('input',()=>{if(!(+document.getElementById('c').value>0))document.getElementById('r').textContent=tr('請輸入成本')});
+document.getElementById('cp').onclick=async e=>{let k='已複製 0908099449';try{await navigator.clipboard.writeText('0908099449')}catch(x){k='請手動輸入 0908099449'}e.target.firstChild.nodeValue=tr(k)};
+let s=0;try{s=+localStorage.lang||0}catch(e){}set(s>2?0:s)})();
+</script>
+</body>
+</html>
